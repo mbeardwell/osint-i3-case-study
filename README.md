@@ -12,7 +12,7 @@ This repository contains an OSINT case study that demonstrates geolocation and i
 </div>
 
 This case study explores investigative techniques for reconstructing
-location and identity from extremely limited input — sparse,
+location and identity from extremely limited input, sparse,
 unstructured video publications on YouTube. It was conducted to support
 my professional portfolio demonstrating capability in low-signal
 investigative techniques, geolocation, and ethical open-source
@@ -37,11 +37,10 @@ disclosed only for educational purposes.
 # Introduction
 
 This case study demonstrates how analysis of publicly-accessible
-information — including video footage, social metadata, and satellite
-imagery — can resolve location and identity with very low-signal input.
+information, including video footage, social metadata, and satellite
+imagery, can resolve location and identity with very low-signal input.
 
-In the UK, the investigative framework I will use is called ‘I3’ —
-‘Intelligence, Investigation, Inference’ — which follows this
+In the UK, the investigative framework I will use is called ‘I3’, ‘Intelligence, Investigation, Inference’, which follows this
 information pipeline:
 
 <div class="center">
@@ -51,7 +50,7 @@ $\rightarrow$ Intelligence Report
 
 </div>
 
-Processed raw public data — structured, validated, and analysed — is
+Processed raw public data, structured, validated, and analysed, is
 often referred to as ‘OSINT’. Despite the name, OSINT is not
 intelligence in the decision-ready information sense. It is the input to
 the investigation, not the output.
@@ -65,7 +64,7 @@ them along with the video and its timestamp of when the location was
 filmed. I will explain with each one how I obtained precise GPS
 coordinates.
 
-This report is anonymised — locations, video titles, video timestamps,
+This report is anonymised: locations, video titles, video timestamps,
 personal details and any other identifying information have not been
 included. I have transformed the original images using ‘posterisation’
 to make it more difficult to use them to re-identify their source.
@@ -244,7 +243,7 @@ numbers corresponded to which flats so I looked on Google Street View
 which showed a plaque with flat numbers on them. The numbers were
 ascending vertically which corresponded to the same vertically ascending
 numbers on the online map. This let me deduce that the balcony was
-located outside one of eight flats — four on floor one and four on floor
+located outside one of eight flats, four on floor one and four on floor
 two.
 
 If further assumptions were made, you could infer a likely flat number
@@ -263,7 +262,7 @@ On the subject’s earliest published video on YouTube, the description
 below links to a Python Jupyter Notebook file on Google Drive. The
 file’s owner is still pseudonymous, but searching comments in this file
 on Google retrieves the same notebook uploaded to Google Colab by a
-personal email account — the handle revealing the owner’s full name.
+personal email account, the handle revealing the owner’s full name.
 
 A Google Image search for this handle reveals a portrait of a person
 from a LinkedIn profile. The profile’s owner is wearing the same
@@ -353,7 +352,7 @@ data collection as well as the tools I used to create the report.
 
 I’ve demonstrated that efforts to separate online personas from
 real-world identities can be insufficient against an ethical, motivated,
-and capable actor using only publicly accessible data — let alone a
+and capable actor using only publicly accessible data, let alone a
 malicious one. I’ve learnt how powerful structured public data can be
 and how important it is to maintain robust ethics. It also gave me
 practical experience with geolocation, social graph resolution, and
