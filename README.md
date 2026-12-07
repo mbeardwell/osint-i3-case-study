@@ -46,8 +46,8 @@ information pipeline:
 
 <div class="center">
 
-Raw Data $\rightarrow$ Processed Data $\rightarrow$ (Investigation)
-$\rightarrow$ Intelligence Report
+Raw Data $`\rightarrow`$ Processed Data $`\rightarrow`$ (Investigation)
+$`\rightarrow`$ Intelligence Report
 
 </div>
 
@@ -334,8 +334,8 @@ data collection as well as the tools I used to create the report.
 
 - Frame-by-frame inference from video footage
 
-- Visual feature matching across data formats (video $\leftrightarrow$
-  satellite $\leftrightarrow$ map)
+- Visual feature matching across data formats (video $`\leftrightarrow`$
+  satellite $`\leftrightarrow`$ map)
 
 - Manual geolocation using architecture and object placement
 
